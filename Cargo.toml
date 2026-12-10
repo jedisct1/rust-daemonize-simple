@@ -1,6 +1,6 @@
 [package]
 name = "daemonize-simple"
-version = "0.1.7"
+version = "0.1.8"
 authors = ["Frank Denis <github@pureftpd.org>"]
 edition = "2018"
 description = "Unix daemonization with double-fork process detachment, PID files, and standard I/O redirection."
