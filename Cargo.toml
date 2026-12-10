@@ -7,6 +7,7 @@ description = "Unix daemonization with double-fork process detachment, PID files
 keywords = ["daemon", "daemonize", "unix", "fork", "process"]
 license = "MIT"
 repository = "https://github.com/jedisct1/rust-daemonize-simple"
+include = ["/src/**/*.rs"]
 
 [dependencies]
 libc = "0.2"
